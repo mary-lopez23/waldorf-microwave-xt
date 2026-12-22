@@ -62,3 +62,4 @@ Set up a fixed MIDI port and channel in the preferences on day one and never cha
 Waldorf and Microwave Xt are trademarks of their respective owner. This editor is an independent Windows tool and is not affiliated with or endorsed by the hardware manufacturer. Patch behavior depends on your MIDI interface and firmware version.
 
 <!-- m:83351c6ab1 -->
+
